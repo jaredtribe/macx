@@ -214,6 +214,10 @@ gh repo create my-thing --public && macx ship . --title "My Thing"
 - Only public attestations are shared
 - You control what gets registered
 
+## Acknowledgments
+
+Architected with [Brendan](https://github.com/azzabazazz), whose prompt sparked the MACX concept.
+
 ## License
 
 MIT — Ship freely.
